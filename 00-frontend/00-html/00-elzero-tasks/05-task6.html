@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Practice</title>
+  </head>
+
+  <!-- Each task should be in its individual form, but i collected 'em for simplicity -->
+  <body>
+    <h1>Task One</h1>
+    <form action="test.py" method="post" validate>
+        <div class="user">
+          <label for="user">Username: </label>
+          <br>
+          <input type="text" id="user" placeholder="Enter Username here!" required name="user">
+        </div>
+
+        <hr>
+
+        <div class="pass">
+          <label for="pass">Password: </label>
+          <br>
+          <input
+              type="password"
+              id="pass" 
+              placeholder="Enter a complex password" 
+              minlength="5" 
+              name="pass"
+            >
+        </div>
+
+        <hr>
+
+        <div class="mobile">
+          <label for="mobile">Mobile Number: </label>
+          <br>
+          <input type="text" id="mobile" placeholder="+20100 (234) 123" name="phone">
+        </div>
+
+        <hr>
+
+        <div class="mail">
+          <label for="mail">Email: </label>
+          <br>
+          <input type="email" id="mail" placeholder="write a valid email" required name="mail">
+        </div>
+        
+        <hr>
+
+        <div class="subject">
+          <label for="sub">Subject: </label>
+          <br>
+          <input type="text" id="sub" name="subject" placeholder="Enter your subject">
+        </div>
+
+        <hr>
+        <div class="hidden">
+          <input type="text" value="0123456" hidden name="constant">
+        </div>
+
+        <div class="send">
+          <input type="submit" value="Send Data">
+        </div>
+
+        <br>
+
+        <div class="reset">
+          <input type="reset" value="Empty Form">
+        </div>
+    </form>
+
+    <br>
+    <br>
+    <hr>
+
+    <h1>Task Two</h1>
+    <form>
+      <div class="range">
+        <input type="range" name="range" step="50" max="500">
+      </div>
+    </form>
+
+    <br>
+    <br>
+    <hr>
+    <h1>Task Three</h1>
+    <form action="" method="get">
+      <input type="text" name="token" value="b92f1fc2fce391ad7af633723afd3055" hidden>
+
+      <div class="mail">
+        <label for="mail">Email</label>
+        <input type="email" name="email" id="mail" value="o@o.com" disabled>
+      </div>
+
+      <br>
+
+      <div class="user">
+        <label for="usr">Username</label>
+        <input type="text" name="user" id="usr" autofocus required minlength="5" maxlength="20">
+      </div>
+
+      <br>
+      <div class="reset">
+        <input type="reset" value="Empty">
+      </div>
+      <br>
+      <div class="submit">
+        <input type="submit" value="Send">
+      </div>
+    </form>
+
+    <br>
+    <br>
+    <hr>
+    <h1>Task Four</h1>
+
+    <form action="">
+      <div class="ps">
+        <input type="checkbox" name="skills" id="ps" checked>
+        <label for="ps">Problem Solving</label>
+      </div>
+
+      <div class="logical">
+        <input type="checkbox" name="skills" id="logical">
+        <label for="logical">Logical Thinking</label>
+      </div>
+
+      <div class="as">
+        <input type="checkbox" name="skills" id="as">
+        <label for="as">Advanced Search</label>
+      </div>
+
+      <div class="analysis">
+        <input type="checkbox" name="skills" id="analysis">
+        <label for="analysis">Analysis</label>
+      </div>
+
+      <div class="planning">
+        <input type="checkbox" name="skills" id="planning">
+        <label for="planning">Planning</label>
+      </div>
+
+      <hr>
+
+      <div>
+        <input type="radio" name="job" id="pm">
+        <label for="pm">Project Manager</label>
+      </div>
+      <div>
+        <input type="radio" name="job" id="system-analyst">
+        <label for="system-analyst">System Analyst</label>
+      </div>
+      <div>
+        <input type="radio" name="job" id="backend">
+        <label for="backend">Back-End Developer</label>
+      </div>
+      <div>
+        <input type="radio" name="job" id="frontend" checked>
+        <label for="frontend">Front-End Developer</label>
+      </div>
+      <div>
+        <input type="radio" name="job" id="sm">
+        <label for="sm">Scrum Master</label>
+      </div>
+
+      <hr>
+      <!-- Task 5 -In the same form- -->
+      <div>
+        <label for="book">Choose Book: </label>
+        <select name="books" id="book">
+          <optgroup label="PHP">
+            <option value="5.0" selected>V5.0</option>
+            <option value="7.0">V7.0</option>
+            <option value="8.0">V8.0</option>
+          </optgroup>
+
+          <optgroup label="Python">
+            <option value="2.0">V2.0</option>
+            <option value="3.0">V3.0</option>
+            <option value="3.9">V3.9</option>
+          </optgroup  >
+        </select>
+      </div>
+
+      <hr>
+      <div>
+        <textarea name="brief" id="area" placeholder="Write here why you want to learn programming?" cols="40" rows="10"></textarea>
+      </div>
+
+      <br>
+      <br>
+      <hr>
+
+      <!-- novalidate target="_blank"-->
+      <div>
+        <label for="search">Search</label>
+        <br>
+        <input type="search" name="result" id="search" placeholder="Enter a search word">
+      </div>
+      
+      <br>
+
+      <div>
+        <label for="file">Upload: </label>
+        <br>
+        <input type="file" name="file" id="file">
+      </div>
+
+      <br>
+
+      <div>
+        <label for="add">URL</label>
+        <br>
+        <input type="url" name="address" id="add">
+      </div>
+
+      <br>
+
+      <input type="reset" name="" id="" value="Empty">
+      <input type="submit" name="" id="" value="Save">
+      <br>
+      <br>
+      <hr>
+
+      <!--  -->
+      <div>
+        <label>Date</label>
+        <input type="date" name="start-event" value="1982-10-25" autofocus>
+      </div>
+
+      
+      <br>
+
+      <div>
+        <label>Month</label>
+        <input type="month" value="1928-10">
+      </div>
+
+      <br>
+      <input type="reset" value="Empty">
+      <input type="submit" value="Save">
+
+      <br>
+      <br>
+      <hr>
+      <pre>
+        Hello Line One
+        Hello Line Two
+        Hello Line Three
+              Hello Line Four
+      </pre>
+
+      <iframe src="https://elzero.org/courses/html/assignments/form" frameborder="1" width="400" height="400"></iframe>
+    </form>
+  </body>
+</html>
