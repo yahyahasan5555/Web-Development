@@ -1,0 +1,70 @@
+/* ONE */
+/* Any Element With Class Title */
+.title {
+}
+
+/* Any element with id = nav */
+#nav {
+}
+
+/* any div */
+div {
+}
+
+/* any h2 */
+h2 {
+}
+
+/*-------------------------------------- */
+/* FIVE */
+/* Valid */
+._user-name {
+}
+
+/* Valid */
+.-user-name {
+}
+
+/* Not-Valid */
+.1user-name {
+}
+
+/* Not Valid */
+.@user-name {
+}
+
+/* not valid */
+.user@name {
+}
+
+/* valid */
+._user10name {
+}
+
+/* valid */
+.u {
+}
+
+/* --------------------------------------- */
+/* SIX */
+/* BAD */
+.USERNAME {
+}
+
+/* BAD */
+.UserName {
+}
+
+/* EXCELLENT */
+.user-name {
+}
+
+/* BAD */
+.userName {
+}
+
+/* BAD */
+.usernameprofile {
+}
+
+/* ---------------------------------- */
