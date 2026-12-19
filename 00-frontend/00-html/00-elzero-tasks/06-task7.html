@@ -1,0 +1,32 @@
+<!-- 
+       - the right element in the form to submit the data, is an input of type 'submit'
+       - the right element to be the title of the whole page is h1
+       - the right element to be a title of any section inside the page is from h2 to h6
+       - the right element to contain a paragraph is <p>
+       - we determine the language of the page by lang attribute in html tag, e.g. <html lang="en">
+       - in the accessability world is preferred to right '10 to 20' instead '10-20'
+       - will change its role to checkbox or something like this, and give it a tabindex='0'
+       - ARIA -> Accessible Rich Internet Applications
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Accessability Practice</title>
+</head>
+<body>
+       <div class="choose-skill">
+
+       <input type="checkbox" id="skill1">
+       <label for="skill1">Python</label>
+
+       <input type="checkbox" id="skill2">
+       <label for="skill2">PHP</label>
+
+       <input type="checkbox" id="skill3">
+       <label for="skill3">JavaScript</label>
+
+       </div>
+</body>
+</html>
