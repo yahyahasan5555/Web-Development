@@ -1,0 +1,103 @@
+div {
+       width: 500px;
+       margin: auto;
+       padding: 20px;
+       color: white;
+}
+
+.assign-1-shape-1 {
+       background-color: rgb(138, 43, 226);
+}
+
+.assign-1-shape-2 {
+       background-color: hsl(271, 76%, 53%, 50%);
+}
+
+.assign-1-shape-3 {
+       background-color: #8a2be2;
+       opacity: 0.1;
+}
+
+/* ------------------------------------ */
+
+.task2 div {
+       width: 400px;
+       height: 400px;
+       background-color: rgb(217, 212, 212);
+       background-image: url(../00-Attachments/hBLhnIYmojyvneIpiWlVUOOMTFc1yx1LIdjqfOAV.png);
+
+}
+
+.task2 .a {
+       background-repeat: no-repeat;
+}
+
+.task2 .b {
+       background-repeat: repeat-y;
+}
+
+.task2 .c {
+       background-repeat: repeat-x;
+}
+
+/* .task2 .d { // by default.
+       background-repeat: repeat;
+} */
+
+/* ------------------------------------------- */
+
+.task3 div{
+       background-color: rgb(215, 215, 215);
+       background-image: url(../00-Attachments/hBLhnIYmojyvneIpiWlVUOOMTFc1yx1LIdjqfOAV.png);
+       height: 400px;
+       width: 400px;
+}
+
+.task3 .a {
+       background-repeat: no-repeat;
+}
+
+.task3 .b {
+       background-repeat: repeat-y;
+       background-position: right;
+}
+
+.task3 .c {
+       background-repeat: repeat-x;
+       background-position: bottom;
+}
+
+/* .task3 .d { // the default choice.
+       background-repeat: repeat;
+} */
+
+/* -------------------------------------------- */
+
+.task4 div {
+       width: 400px;
+       height: 400px;
+       background-color: rgb(215, 215, 215);
+       background-image: url(../00-Attachments/hBLhnIYmojyvneIpiWlVUOOMTFc1yx1LIdjqfOAV.png);
+}
+
+.task4 .a {
+       background-size: 80%;
+       background-repeat: no-repeat;
+}
+
+.task4 .b {
+       background-repeat: no-repeat;
+       background-size: 80% 100%;
+       background-position: right;
+}
+
+.task4 .c {
+       background-repeat: no-repeat;
+       background-size: 100% 80%;
+       background-position: bottom;
+}
+
+.task4 .d {
+       background-repeat: no-repeat;
+       background-position: right bottom;
+}
