@@ -1,0 +1,28 @@
+.parent .child .title {
+       color: red;
+}
+
+.parent .title {
+       color: blue;
+}
+
+.parent p,
+.title {
+       color: green;
+}
+
+/* ------------------------------- */
+
+.assign-2 {
+       max-width: 400px;
+       width: fit-content;
+       background-color: darkred;
+       color: white;
+       padding: 10px;
+       margin: 10px;
+       max-height: 40px;
+}
+
+.d {
+       overflow: hidden;
+}
