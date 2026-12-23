@@ -1,0 +1,67 @@
+body {
+       margin-bottom: 500px;
+}
+
+.assignment-1 {
+       font-size: 60px;
+       text-shadow: 2px 2px 0 rgb(233, 100, 122), 5px 5px 5px black;
+}
+/* ---------------------------- */
+
+.assignment-2 {
+       text-align: center; 
+       font-size: 40px;
+
+}
+
+.assignment-2 .one {
+       text-transform: uppercase;
+}
+
+.assignment-2 .two {
+       text-transform: capitalize;
+}
+/* --------------------------------------------- */
+
+.assignment-3 div {
+       background-color: #EEE;
+       width: 400px;
+       padding: 20px;
+       margin: 20px;
+}
+
+.assignment-3 .one {
+       /*
+              default behavior   
+              white-space: wrap; 
+       */
+}
+
+
+.assignment-3 .two {
+       white-space: nowrap;
+       overflow: hidden;
+}
+
+
+.assignment-3 .three {
+       white-space: nowrap;
+       overflow: hidden;
+       text-overflow: ellipsis
+}
+
+/* ----------------------------------------- */
+
+.assignment-4 a {
+       font-size: 80px;
+       background-color: rgb(3, 150, 96);
+       color: white;
+
+       text-decoration: none;
+       text-transform: capitalize;
+
+       padding: 10px 20px;
+       margin: 20px;
+
+       border-bottom: 10px solid rgba(20, 19, 19, .5);
+}
