@@ -1,0 +1,50 @@
+.task1 div {
+       background-color: #EEE;
+       display: inline-block;
+       padding: 10px;
+       margin: 10px;
+       outline: 5px solid black;
+}
+
+.task1 .a {
+       border: 5px solid red;
+
+}
+
+.task1 .b {
+       border-width: 5px;
+       border-style: solid;
+       border-color: blue green;
+}
+
+.task1 .c {
+       border-width: 5px;
+       border-style: dashed;
+       border-color: red green blue yellow;
+}
+
+/* --------------------------------- */
+
+.task2 .element {
+       display: block;
+       width: 400px;
+       background-color: #EEE;
+
+       padding: 10px;
+       margin: 10px;      
+       outline: 10px solid #EEE;
+
+}
+
+.task2 .element-1 {
+       border-left: 5px solid deeppink;
+}
+
+.task2 .element-2 {
+       border-left: 5px solid deeppink;
+       visibility: hidden;
+}
+
+.task2 .element-3 {
+       border-left: 5px solid green;
+}
