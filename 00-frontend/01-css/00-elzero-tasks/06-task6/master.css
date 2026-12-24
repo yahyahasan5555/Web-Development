@@ -1,0 +1,59 @@
+.parent {
+       font-family: sans-serif;
+       font-weight: bold;
+
+       width: 800px;
+       background-color: #EEE;
+}
+
+.box {
+       float: left;
+       margin-top: 15px; 
+       margin-left: 15px; 
+       padding: 20px 0;
+       text-align: center;
+       background-color: #ddd;
+}
+
+.parent .full {
+       width: calc((100% - 30px));
+}
+
+.parent .third {
+       width: calc((100% - 60px) / 3);
+}
+
+.parent .half {
+       width: calc((100% - 45px) / 2);
+}
+
+.parent .quarter {
+       width: calc((100% - 75px) / 4);
+}
+
+.clear {
+       clear: both;
+       height: 15px;
+}
+
+/* -------------------------------------------------- */
+
+.normal,
+.one,
+.two {
+  margin: 20px auto;
+  width: 300px;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 20px;
+  background-color: rgb(169, 165, 165); /* Get The Background From Image */
+  color: black;
+}
+
+.one {
+       background-color: rgb(169 165 165 / .1);
+}
+
+.two {
+       opacity: .1;
+}
