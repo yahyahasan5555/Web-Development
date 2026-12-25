@@ -1,0 +1,141 @@
+.assignment-1 div {
+       background-color: #eee;
+       height: 100px;
+       width: 100px;
+
+       display: inline-block;
+       position: relative;
+       
+       margin: 10px;
+       
+       border: 3px solid black;
+       border-radius: 50%;
+
+       box-shadow: -7px -5px 0 0 #f15050, 7px 5px 0 0 rgb(12, 142, 186);
+
+       counter-increment: div-counter;
+}
+
+.assignment-1 div::before {
+       content: counter(div-counter);
+
+       position: absolute;
+       top: -15px;
+       left: 35px;
+       
+       width: 30px;
+       height: 30px;
+       border-radius: 50%;
+       
+       background-color: black;
+       color: white;
+       text-align: center;
+       font-size: 22px;
+}
+
+.assignment-1 div::after {
+       content: "Element";
+       font-size: 20px;
+
+       height: 20px;;
+
+       position: absolute;
+       top: 40px;
+       left: 15px
+}
+
+/* ----------------------------------- */
+
+.assignment-2 div {
+       background-color: #eee;
+       width: 100px;
+       height: 100px;
+
+       margin: auto;
+       box-shadow: 1px 1px 15px 0px black inset;
+
+       border-bottom-left-radius: 50%;
+       border-top-right-radius: 50%;
+
+       border-top-left-radius: 10px 30px;
+       border-bottom-right-radius: 10px 30px;
+}
+
+/* ----------------------------------------------------------- */
+
+.assignment-3  {
+       width: 550px;
+       margin: 0 auto;
+
+       position: relative;
+       overflow: hidden;
+}
+
+.one,
+.two {
+
+       background-color: #eee;
+       margin: 5px;
+       width: calc(50% - 30px);
+       text-align: center;
+}
+
+.one {
+       float: left;
+}
+
+.two {
+       float: right;
+}
+
+.desc {
+       margin: 20px;
+       padding: 10px;
+       background-color: rgb(9, 119, 253);
+       color: white;
+       font-weight: bold;
+       font-size: 20px;
+
+       border-radius: 10px;
+}
+
+.price {
+       background-color: #8b8888;
+
+       width: 200px;
+       height: 200px;
+       line-height: 200px;;
+
+       margin: 20px auto;
+       font-size: 30px;
+       border-radius: 50%;
+}
+
+.one::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 5px;
+  width: 2px;
+  height: calc(100% - 10px);
+  background-color: rgb(9, 119, 253);
+}
+
+.two::after {
+  content: "Or";
+  
+  position: absolute;
+  top: calc(50% - 18px);
+  left: calc(50% - 17px);
+
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+
+  text-align: center;
+  color: white;
+  font-weight: bold;
+  
+  background-color: rgb(9, 119, 253);
+  border-radius: 50%;
+}
