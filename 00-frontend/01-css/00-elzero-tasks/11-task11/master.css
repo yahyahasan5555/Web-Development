@@ -1,0 +1,257 @@
+.assignment-1 div {
+       width: 100px;
+       height: 100px;
+       
+       background-color: #eee;
+       color: orangered;
+       font-weight: bold;
+
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       
+       border-radius: 50%;
+       margin: 30px auto;
+
+       box-shadow: -5px 0 0 0px rgb(61, 152, 237), 5px 0 0  orangered;       
+}
+
+/* ------------------------------------------------- */
+
+.assignment-2 {
+       width: 600px;
+       height: 300px;
+
+       background-color: #eee;
+       margin: 30px auto;
+
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: space-around;
+       align-content: space-between;
+       text-align: center;
+}
+
+.assignment-2 div {
+       background-color: orangered;
+       color: white;
+       width: calc(80% / 3);
+
+       padding: 10px;
+       margin: 10px;
+}
+
+/* ---------------------------------------------------------- */
+
+.assignment-3 {
+       width: 600px;
+       height: 300px;
+
+       margin: 20px auto;
+       padding: 10px;
+       background-color: #eee;
+
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: space-between
+}
+
+.assignment-3 div {
+       width: calc((100% - 30px) / 3);
+       height: 150px;
+
+       background-color: orangered;
+       color: white;
+       font-family: Arial, Helvetica, sans-serif;
+
+       display: flex;
+       justify-content: center;
+       align-items: center;
+}
+
+.assignment-3 .six   {order: 1;}
+.assignment-3 .three {order: 2;}
+.assignment-3 .four  {order: 3;}
+.assignment-3 .five  {order: 4;}
+.assignment-3 .two   {order: 5;}
+.assignment-3 .one   {order: 6;}
+
+.assignment-3 .three,
+.assignment-3 .one {
+       height: 38px;
+}
+
+.assignment-3 .one {
+       align-self: flex-end;
+}
+
+/* ---------------------------------------------------------------- */
+
+.assignment-4 {
+       width: 600px;
+       height: 300px;
+       margin: 20px auto;
+       padding: 10px;
+       background-color: #eee;
+
+       display: flex;
+       flex-direction: column;
+       align-items: flex-end;
+       justify-content: space-between;       
+}
+
+.assignment-4 div {
+       flex-basis: 150px;
+       background-color: orangered;
+       padding: 10px;
+
+       color: white;
+       font-weight: bold;
+
+       display: flex;
+       justify-content: center;
+       align-items: center;
+}
+
+.assignment-4 .two {
+       align-self: flex-start;
+       width: 300px
+}
+
+/* --------------------------------------------------------- */
+
+.assignment-5 {
+       width: 600px;
+       height: 300px;
+
+       background-color: #eee;
+       margin: 20px auto;
+       padding: 10px;
+
+       display: flex;
+       flex-direction: row;
+       justify-content: space-between;
+}
+
+.assignment-5 div {
+       font-weight: bold;
+       width: calc((100% - 200px) / 4);
+
+       color: white;
+
+       display: flex;
+       justify-content: center;
+       align-items: center;
+
+       height: 50%;
+}
+
+.assignment-5 .four {
+       order: 1;
+       background-color: purple;
+       align-self: flex-end
+}
+
+.assignment-5 .one {
+       order: 2;
+       background-color: orange;
+       align-self: flex-start;
+}
+
+
+.assignment-5 .two {
+       order: 3;
+       background-color: lightgreen;
+       align-self: flex-end;
+}
+
+
+.assignment-5 .three {
+       order: 4;
+       background-color: brown;
+       align-self: flex-start;
+}
+
+/* --------------------------------------------------------- */
+
+:root {
+  --space: 15px;
+  --link-space: 10px;
+  --page-color: #eee;
+  --box-color: #ddd;
+}
+
+/* un-comment the lines below to see the result */
+/* * { 
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+} */
+
+html,
+body {
+  height: 100%;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: var(--space);
+  background-color: var(--page-color);
+  font-family: Arial, sans-serif;
+}
+
+.header,
+.main-area,
+.footer {
+  display: flex;
+}
+
+.header,
+.main-area {
+  margin-bottom: var(--space);
+}
+
+.logo,
+.links,
+.content,
+.sidebar,
+.footer {
+  background-color: var(--box-color);
+  padding: var(--space);
+}
+
+.logo {
+  width: 100px;
+  margin-right: var(--space);
+  text-align: center;
+}
+
+.links {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  list-style: none;
+}
+
+.links li {
+  margin-left: var(--link-space);
+}
+
+.main-area {
+  flex: 1;
+}
+
+.content {
+  width: 70%;
+  margin-right: var(--space);
+}
+
+.sidebar {
+  width: 30%;
+}
+
+.footer {
+  justify-content: space-between;
+}
