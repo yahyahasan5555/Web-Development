@@ -1,0 +1,73 @@
+.assignment-1 {
+       width: 500px;
+       height: 200px;
+
+       margin: 80px auto;
+       background-color: #eee;
+       text-align: center;
+
+       transition-property: margin;
+       transition-duration: 500ms;
+       transition-delay: 0;
+
+
+}
+
+.assignment-1 .one {
+       padding-top: 30px;
+}
+
+.assignment-1 .two {
+       background-color: #a4a4a4;
+
+       padding: 20px;
+       margin: 10px 30px;
+
+       transition-property: margin;
+       transition-duration: .5s;
+       transition-delay: .5s;
+}
+
+.assignment-1:hover {
+       margin-top: 0;
+}
+
+.assignment-1:hover > .two {
+       margin-top: 50px;
+}
+
+/* ----------------------------------------------- */
+
+.assignment-2 div {
+       font-family: sans-serif;
+       background-color: #eee !important;
+       color: black !important;
+       border: none !important;
+       font-weight: bold;
+       width: 400px;
+       margin: auto;
+       text-align: center;
+       font-size: 0 !important;
+}
+
+.assignment-2 div::before {
+       content: "Elzero";
+       font-size: 20px !important;
+
+}
+
+/* ---------------------------------------------- */
+
+/* :root {
+  --mainColor: #009688;
+  --mainPadding: 10px;
+} */
+
+.assignment-3 div {
+       padding: var(--mainPadding, 10px);
+       border: 3px solid var(--mainColor, black);
+       margin: 10px;
+
+       color: var(--mainColor, red);
+       font-size: 20px;
+}
