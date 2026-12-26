@@ -1,0 +1,112 @@
+.assignment-1 div {
+       width: 300px;
+       height: 200px;
+       margin: 50px auto;
+
+       display: flex;
+       justify-content: center;
+       align-items: center;
+
+       background-color: #eee;
+       color: #03a9f4;
+       font-size: 30px;
+       font-weight: bold;
+
+       position: relative;
+}
+
+.assignment-1 div::after {
+       content: "";
+
+       width: 300px;
+       height: 200px;
+
+       position: absolute;
+       z-index: -1;
+
+       background-color: #03a9f4;
+       transform: rotate(-8deg);
+}
+
+
+.assignment-1 div::before {
+       content: "";
+
+       width: 300px;
+       height: 200px;
+
+       position: absolute;
+       z-index: -1;
+
+       background-color: #e91e63;
+       transform: rotate(8deg);
+}
+
+/* ---------------------------------------------- */
+
+.assignment-2 div {
+       width: 200px;
+       height: 200px;
+
+       margin: 20px auto;
+
+       background-color: #eee;
+       font-size: 25px;
+       font-weight: bold;
+
+       display: flex;
+       justify-content: center;
+       align-items: center;
+
+       border-radius: 50%;
+       position: relative;
+}
+
+.assignment-2 div::after {
+       content: "";
+       width: 200px;
+       height: 200px;
+
+       background-color: #e91e63;
+       
+       border-radius: 50%;
+
+       position: absolute;
+       z-index: -1;
+       
+       border-style: solid;
+       border-width: 10px;
+       border-color: #e91e63 #e91e63 #e91e63 white;
+
+       transition: .5s;
+}
+
+.assignment-2 div::before {
+       content: "";
+       width: 200px;
+       height: 200px;
+
+       background-color: #03a9f4;
+       
+       border-radius: 50%;
+
+       position: absolute;
+       z-index: -1;
+       
+       border-style: solid;
+       border-width: 20px;
+       border-color: #03a9f4 white #03a9f4 #03a9f4;
+
+       transition: .5s;
+       transition-delay: .5s;
+}
+
+
+/* ----------------------------------- */
+.assignment-2 div:hover::after {
+       transform: rotate(1turn);
+}
+
+.assignment-2 div:hover::before {
+       transform: rotate(180deg);
+}
