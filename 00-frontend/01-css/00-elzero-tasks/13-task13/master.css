@@ -1,0 +1,196 @@
+body {
+padding-bottom: 1000px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.assignment-1 .grid {
+  background-color: #ddd;
+  padding: 20px;
+  margin: 20px auto;
+
+  width: 800px;
+  height: 400px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 40px 1fr;
+  gap: 20px;
+  
+  counter-reset: counter;
+
+}
+
+.assignment-1 .grid div {
+       background-color: #607d8b;
+       color: white;
+       font-size: 20px;
+       font-weight: bold;
+       font-family: Arial, Helvetica, sans-serif;
+
+       display: flex;
+       justify-content: center;
+       align-items: center;
+}
+
+.assignment-1 .grid div::before {
+       counter-increment: counter;
+       content: "Element " counter(counter);
+}
+
+/* -------------------------------------------- */
+
+.assignment-2 {
+       width: 700px;
+       height: 300px;
+       margin: 0 auto;
+}
+
+.assignment-2 .layout {
+       height: 100%;
+
+       display: grid;
+       grid-template-columns: 3fr 1fr;
+       grid-template-rows: 50px 1fr 50px;
+
+       font-family: Arial, Helvetica, sans-serif;
+       color: white;
+}      
+
+.assignment-2 .layout > * {
+       padding: 15px;
+}
+
+.assignment-2 .layout header {
+       background-color: #03a9f4;
+       grid-column: span 2;
+}
+
+.assignment-2 .layout header::before {
+       content: "Header";
+}      
+
+.assignment-2 .layout section {
+       background-color: #ff5722;
+}
+
+
+.assignment-2 .layout section::before {
+       content: "section";
+}      
+
+
+.assignment-2 .layout aside{
+       background-color: #607d8b;
+}
+
+
+.assignment-2 .layout aside::before {
+       content: "Aside";
+}      
+
+
+.assignment-2 .layout footer {
+       background-color: #009688;
+       grid-column: span 2;
+}
+
+
+.assignment-2 .layout footer::before {
+       content: "Footer";
+}      
+
+/* ------------------------------------------------------ */
+
+.assignment-3 .grid {
+       background-color: #ddd;
+       padding: 20px;
+       width: 800px;
+       height: 400px;
+
+       margin: 20px auto;
+
+       display: grid;
+       grid-template-rows: 1fr auto;
+       grid-template-columns: auto 1fr 1fr auto;
+       gap: 10px;
+}
+
+.assignment-3 .grid div {
+       background-color: #403f3f;
+       color: white;
+       font-weight: bold;
+
+       display: flex;
+       justify-content: center;
+       align-items: center;
+}
+
+/* ---------------------------------------------------------------------- */
+
+.assignment-4 .grid {
+       background-color: #ddd;
+       padding: 20px;
+       width: 800px;
+       height: 400px;
+
+       margin: 20px auto;
+
+       display: grid;
+       grid-template-columns: 1fr 1fr 1fr;
+       grid-template-rows: repeat(6, 1fr);
+       gap: 10px;
+}
+
+.assignment-4 .grid .eight {
+       order: -1;
+       grid-column: span 3;
+}
+
+.assignment-4 .grid .one {
+       order: 8;
+       grid-column: span 3;
+}
+
+.assignment-4 .grid .two {grid-column: span 2;}
+.assignment-4 .grid .five {grid-column: span 2; grid-row: span 3;}
+
+.assignment-4 .grid div {
+       background-color: #03a9f4;
+       color: white;
+       font-weight: bold;
+       font-size: 20px;
+
+       display: flex;
+       align-items: center;
+       justify-content:  center;
+}
+
+/* ------------------------------------------------------------------------------- */
+
+.assignment-5 .grid {
+       background-color: #ddd;
+       padding: 20px;
+       width: 800px;
+       height: 400px;
+
+       margin: 20px auto;
+       display: grid;
+       grid-template-columns: 1fr 1fr;
+       grid-template-rows: auto auto;
+       align-content: space-between;
+       gap: 10px;
+}
+
+.assignment-5 .grid div {
+       color: white;
+       background-color: #e91e63;
+       font-weight: bold;
+
+       display: flex;
+       align-items: center;
+       justify-content: center;
+}
