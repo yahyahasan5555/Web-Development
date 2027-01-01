@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.assignment-1 {
+       background-color: #EEE;
+       height: 500px;
+
+       position: relative
+}
+
+.assignment-1 div {
+       width: 50px;
+       height: 50px;
+
+       position: absolute;
+       left: calc(50% - 25px);
+       top: calc(50% - 25px);
+       
+
+       border-radius: 50%;
+       border: 3px solid #1996f0;
+       border-right-color: transparent;
+
+       animation-name: loading;
+       animation-duration: 1s;
+       animation-iteration-count: infinite;
+       animation-timing-function: linear;
+
+}
+
+.assignment-1 div::before,
+.assignment-1 div::after {
+       content: "";
+
+       /* the * doesn't apply to these elements, so write it again! */
+       box-sizing: border-box;
+       position: absolute;
+       border-radius: 50%;
+}
+
+/* the outer circle */
+.assignment-1 div::after { 
+       height: 60px;
+       width: 60px;
+
+       top: calc(50% - 30px);
+       left: calc(50% - 30px);
+
+       border: 3px solid #fca400;
+       border-top-color: transparent;
+}
+
+/* the inner circle */
+.assignment-1 div::before { 
+       height: 40px;
+       width: 40px;
+
+       top: calc(50% - 20px);
+       left: calc(50% - 20px);
+
+       border: 3px solid  #eb1d65;;
+       border-left-color: transparent;
+}
+
+
+.assignment-1 div:hover {
+       animation-play-state: paused;
+}
+
+@keyframes loading {
+       0% {
+              transform: rotate(0deg);
+       } 
+       100% {
+              transform: rotate(360deg);
+       }
+}
+
+/* ---------------------------------------------- */
+
